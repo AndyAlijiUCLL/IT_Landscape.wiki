@@ -17,6 +17,9 @@ Bij CI wordt elke keer dat je code pusht naar een repository automatisch een bui
 CD gaat een stap verder: na een succesvolle build wordt de applicatie automatisch klaargezet of uitgerold. In ons geval wordt er automatisch een Docker image gebouwd en gepubliceerd naar GitHub Packages.
  
 ---
+
+<img width="311" height="162" alt="image" src="https://github.com/user-attachments/assets/f95e1049-e4a9-4c13-a42d-092b5149fbb6" />
+
  
 ## Voordelen
  
@@ -33,7 +36,7 @@ CD gaat een stap verder: na een succesvolle build wordt de applicatie automatisc
 Ik heb gebruik gemaakt van de voorbeeldapplicatie uit de Docker tutorial. De code staat in mijn GitHub repository.
 De structuur van het project ziet er zo uit:
 
-<img width="1300" height="700" alt="Screenshot 2026-05-31 033040" src="https://github.com/user-attachments/assets/1bee29d3-cd31-4a53-ac16-e55c2fb136d0" />
+<img width="1000" height="500" alt="Screenshot 2026-05-31 033040" src="https://github.com/user-attachments/assets/1bee29d3-cd31-4a53-ac16-e55c2fb136d0" />
 
 ### Stap 2: Dockerfile controleren
  
@@ -109,9 +112,9 @@ jobs:
  
 Nadat ik het workflow-bestand gepusht had naar GitHub, startte de action automatisch op. Via het tabblad **Actions** in de repository kan je de voortgang en het resultaat bekijken.
  
-<img width="1471" height="746" alt="Screenshot 2026-05-31 032923" src="https://github.com/user-attachments/assets/47a8607f-3a4e-41c6-8c79-2d4569cd674d" />
+<img width="1000" height="500" alt="Screenshot 2026-05-31 032923" src="https://github.com/user-attachments/assets/47a8607f-3a4e-41c6-8c79-2d4569cd674d" />
 
-<img width="1899" height="792" alt="Screenshot 2026-05-31 032916" src="https://github.com/user-attachments/assets/01df3e3f-b2f6-4270-abd3-4728235d1e69" />
+<img width="1000" height="500" alt="Screenshot 2026-05-31 032916" src="https://github.com/user-attachments/assets/01df3e3f-b2f6-4270-abd3-4728235d1e69" />
 
 ### Stap 5: Gepubliceerde image bekijken
  
@@ -132,13 +135,13 @@ git push
 
 ```
 
-<img width="1118" height="409" alt="Screenshot 2026-05-31 034616" src="https://github.com/user-attachments/assets/835d0a70-25b2-4830-b095-3b5ec3529518" />
+<img width="1000" height="500" alt="Screenshot 2026-05-31 034616" src="https://github.com/user-attachments/assets/835d0a70-25b2-4830-b095-3b5ec3529518" />
 
 ### Stap 2: Nieuwe workflow run controleren
  
 In de **Actions** tab zag ik onmiddellijk een nieuwe workflow run starten.
 
-<img width="1173" height="462" alt="Screenshot 2026-05-31 034212" src="https://github.com/user-attachments/assets/40c7818a-6b64-4887-bd52-10c05c5cb413" />
+<img width="1000" height="500" alt="Screenshot 2026-05-31 034212" src="https://github.com/user-attachments/assets/40c7818a-6b64-4887-bd52-10c05c5cb413" />
  
 
 ### Stap 3: Nieuw package controleren
