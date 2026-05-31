@@ -125,3 +125,8 @@ Om te bevestigen dat de pipeline correct triggert bij elke aanpassing, heb ik ee
  
 Ik heb een kleine aanpassing gedaan in de `README.md` en die gepusht:
  
+```bash
+git add .
+git commit -m "test: pipeline triggeren"
+git push
+```
