@@ -1,6 +1,4 @@
-# CI/CD met GitHub Actions
- 
-## Inhoudsopgave
+ ## Inhoudsopgave
 - [Wat is CI/CD?](#wat-is-cicd)
 - [Voordelen van CI/CD](#voordelen)
 - [Mijn CI/CD pipeline](#mijn-cicd-pipeline)
@@ -114,3 +112,8 @@ Nadat ik het workflow-bestand gepusht had naar GitHub, startte de action automat
 <img width="1471" height="746" alt="Screenshot 2026-05-31 032923" src="https://github.com/user-attachments/assets/47a8607f-3a4e-41c6-8c79-2d4569cd674d" />
 
 <img width="1899" height="792" alt="Screenshot 2026-05-31 032916" src="https://github.com/user-attachments/assets/01df3e3f-b2f6-4270-abd3-4728235d1e69" />
+
+### Stap 5: Gepubliceerde image bekijken
+ 
+Na een succesvolle run is de Docker image zichtbaar onder **Packages** op mijn GitHub profiel.
+<img width="1607" height="844" alt="Screenshot 2026-05-31 033601" src="https://github.com/user-attachments/assets/39b9a106-cd90-42c6-ba43-ec9202a9fc62" />
