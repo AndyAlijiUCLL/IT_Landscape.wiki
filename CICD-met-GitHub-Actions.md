@@ -117,3 +117,11 @@ Nadat ik het workflow-bestand gepusht had naar GitHub, startte de action automat
  
 Na een succesvolle run is de Docker image zichtbaar onder **Packages** op mijn GitHub profiel.
 <img width="1607" height="844" alt="Screenshot 2026-05-31 033601" src="https://github.com/user-attachments/assets/39b9a106-cd90-42c6-ba43-ec9202a9fc62" />
+
+## Deel 2: Pipeline testen
+ 
+Om te bevestigen dat de pipeline correct triggert bij elke aanpassing, heb ik een kleine wijziging gedaan in de repository en die gepusht.
+### Stap 1: Bestand aanpassen
+ 
+Ik heb een kleine aanpassing gedaan in de `README.md` en die gepusht:
+ 
