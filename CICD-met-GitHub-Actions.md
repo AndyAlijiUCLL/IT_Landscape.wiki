@@ -129,4 +129,18 @@ Ik heb een kleine aanpassing gedaan in de `README.md` en die gepusht:
 git add .
 git commit -m "test: pipeline triggeren"
 git push
+
 ```
+
+<img width="1118" height="409" alt="Screenshot 2026-05-31 034616" src="https://github.com/user-attachments/assets/835d0a70-25b2-4830-b095-3b5ec3529518" />
+
+### Stap 2: Nieuwe workflow run controleren
+ 
+In de **Actions** tab zag ik onmiddellijk een nieuwe workflow run starten.
+
+<img width="1173" height="462" alt="Screenshot 2026-05-31 034212" src="https://github.com/user-attachments/assets/40c7818a-6b64-4887-bd52-10c05c5cb413" />
+ 
+
+### Stap 3: Nieuw package controleren
+ 
+Na afloop verscheen er een nieuw package in GitHub Packages.
